@@ -9,6 +9,4 @@
 
 Откройте файл `index.html` в браузере. Сборка не нужна.
 
-## Публикация через GitHub Pages
 
-Settings → Pages → Source: Deploy from a branch → ветка `main`, папка `/ (root)`.
