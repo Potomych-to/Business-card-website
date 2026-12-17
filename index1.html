@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Тарадин Даниил — сайт-визитка</title>
+<meta name="claude:search" content="Сайт-визитка студента первого курса ГУАП, группа 4617, направление «Прикладная информатика». Рассказ о себе, выборе программы «Прикладной искусственный интеллект и наука о данных», планах, навыках и достижениях. Тёмная и светлая темы, адаптивная вёрстка.">
+<style>
+:root{--bg:#f6f8fa;--card:#fff;--text:#16202a;--muted:#5b6b7a;--accent:#0f766e;--accent-soft:#d9f2ee;--line:#dde4ea;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1419;--card:#16202a;--text:#e8eef3;--muted:#9fb0bf;--accent:#4fd1c5;--accent-soft:#12312f;--line:#25323d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1419;--card:#16202a;--text:#e8eef3;--muted:#9fb0bf;--accent:#4fd1c5;--accent-soft:#12312f;--line:#25323d;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:21}
+.nav-in{max-width:960px;margin:0 auto;padding:10px 20px;display:flex;gap:6px;overflow-x:auto;align-items:center}
+.nav a{white-space:nowrap;text-decoration:none;color:var(--muted);padding:6px 12px;border-radius:999px;font-size:14px}
+.nav a:hover{background:var(--accent-soft);color:var(--accent)}
+.nav .brand{font-weight:700;color:var(--text);margin-right:8px}
+main{max-width:960px;margin:0 auto;padding:0 20px 48px}
+.hero{padding:56px 0 36px;display:grid;grid-template-columns:140px 1fr;gap:28px;align-items:center}
+.avatar{width:140px;height:140px;border-radius:50%;background:var(--accent-soft);display:grid;place-items:center}
+.avatar svg{width:84px;height:84px}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:var(--accent-soft);color:var(--accent);padding:4px 12px;border-radius:999px;font-size:14px;font-weight:600}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 28px;margin-top:18px}
+section h2{margin:0 0 12px;font-size:22px;display:flex;gap:12px;align-items:center}
+section h2 .n{background:var(--accent);color:var(--bg);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:15px;flex:none}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:20px}
+dl.info{display:grid;grid-template-columns:max-content 1fr;gap:8px 20px;margin:0}
+dl.info dt{color:var(--muted)}dl.info dd{margin:0;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:8px}
+.box{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.box h3{margin:0 0 6px;font-size:16px;color:var(--accent)}
+.box p{margin:0;font-size:15px;color:var(--muted)}
+.steps{list-style:none;padding:0;margin:8px 0 0;border-left:2px solid var(--accent-soft)}
+.steps li{padding:0 0 14px 18px;position:relative}
+.steps li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.steps b{display:block}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:24px 20px 36px}
+@media (max-width:640px){.hero{grid-template-columns:1fr;text-align:center;justify-items:center}.tags{justify-content:center}section{padding:20px}dl.info{grid-template-columns:1fr;gap:2px}dl.info dd{margin-bottom:8px}}
+</style>
+</head>
+<body>
+<header class="nav"><nav class="nav-in">
+<span class="brand">Д. Тарадин</span>
+<a href="#about">О себе</a><a href="#program">Программа</a><a href="#choice">Выбор</a><a href="#plans">Планы</a><a href="#skills">Навыки</a><a href="#achievements">Достижения</a>
+</nav></header>
+
+<main>
+<div class="hero" id="top">
+<div class="avatar" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" style="color:var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="22" r="10"/><path d="M12 54c2-12 10-18 20-18s18 6 20 18"/></svg></div>
+<div>
+<h1>Тарадин Даниил Александрович</h1>
+<p class="lead">Студент первого курса ГУАП. Учусь работать с данными и создавать системы искусственного интеллекта.</p>
+<div class="tags"><span class="tag">Группа 4617</span><span class="tag">Прикладная информатика</span><span class="tag">ИИ и наука о данных</span></div>
+</div>
+</div>
+
+<section id="about"><h2><span class="n">1</span>Краткая информация о себе</h2>
+<dl class="info">
+<dt>ФИО</dt><dd>Тарадин Даниил Александрович</dd>
+<dt>Учебная группа</dt><dd>4617, 1 курс</dd>
+<dt>Направление подготовки</dt><dd>09.03.03 «Прикладная информатика»</dd>
+<dt>Образовательная программа</dt><dd>«Прикладной искусственный интеллект и наука о данных»</dd>
+<dt>Университет</dt><dd>Санкт-Петербургский государственный университет аэрокосмического приборостроения (ГУАП)</dd>
+</dl></section>
+
+<section id="program"><h2><span class="n">2</span>Как я понимаю образовательную программу</h2>
+<p>Для меня эта программа понятна и легко усваивается: все материалы есть в личном кабинете, и в случае пропуска занятия их можно найти там. На мой взгляд, программа даёт возможность подготовить специалиста, который умеет собирать и очищать данные, строить модели и встраивать результат в реальный продукт или бизнес-процесс.</p></section>
+
+<section id="choice"><h2><span class="n">3</span>Почему я выбрал эту программу</h2>
+<p>Это направление я выбрал по рекомендации знакомых: мне посоветовали поступать именно на него. Также меня заинтересовали высокий спрос на специалистов в этой области и широкие профессиональные перспективы.</p></section>
+
+<section id="plans"><h2><span class="n">4</span>Мои профессиональные планы</h2>
+<p>На данный момент я не строю планов работать в этой сфере и даже рассматриваю возможность перевода на другую специальность.</p></section>
+
+<section id="skills"><h2><span class="n">5</span>Интересы и навыки в сфере IT</h2>
+<p>Сейчас я только начинаю системно осваивать IT. На первом курсе знакомлюсь с программированием, веб-технологиями и инструментами разработчика.</p></section>
+
+<section id="achievements"><h2><span class="n">6</span>Достижения и участие в мероприятиях</h2>
+<p>На данный момент у меня нет достижений в сфере IT, но в ближайшем будущем я планирую максимально активно участвовать в мероприятиях, которые предложит вуз.</p></section>
+</main>
+
+<footer>© 2026 Тарадин Даниил Александрович · ГУАП, группа 4617 · <a href="#top" style="color:var(--accent)">Наверх ↑</a></footer>
+</body>
+</html>
